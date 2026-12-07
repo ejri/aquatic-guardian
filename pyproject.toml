@@ -7,7 +7,7 @@ name = "aquatic-guardian"
 version = "1.0.0"
 description = "Verified screening physics, ecology and disclosure tools for the aquatic and animal-welfare impacts of data centres"
 readme = "README.md"
-license = {text = "Apache-2.0"}
+license = {text = "GPL-3.0-only"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 

@@ -1,6 +1,6 @@
 # Detection models bundled with Live ocean
 
-Weights in this folder are third-party. The site Apache-2.0 licence does **not** replace their terms. Screening only. Class labels shown to visitors are mapped to 12 plain groups (see `models.json` `display_groups`).
+Weights in this folder are third-party. The project GPL-3.0 licence does **not** replace their terms — RF-DETR / CFD weights stay **Apache-2.0**; legacy Ultralytics YOLO stacks stay **AGPL-3.0**. Screening only. Class labels shown to visitors are mapped to 12 plain groups (see `models.json` `display_groups`).
 
 | File | Source | Licence | Classes | Notes |
 |---|---|---|---|---|

@@ -3,7 +3,7 @@ message: "If you use this software, the Live ocean page, or the PLUMES rebuild, 
 title: "Aquatic Guardian: a plug-in aquatic, ecological and sentience module for data-centre regulation"
 version: 1.0.0
 date-released: 2026-10-17
-license: Apache-2.0
+license: GPL-3.0-only
 authors:
   - family-names: Elchami
     given-names: Ibrahim

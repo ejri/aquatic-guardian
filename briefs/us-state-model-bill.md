@@ -48,6 +48,6 @@ SECTION 5. Once-through cooling. The [state water agency] shall, within one year
 
 Aquatic Guardian 0.1.0, a Sentient Futures project, building on *Governing the Ocean Server Farm* (Elchami, Kaplan and Daher, Sentient Futures, April 2026). Sources as of 2026-10-25.
 
-Framework, model language and this brief: CC BY 4.0. Code: Apache-2.0. Aquatic Disclosure Schema: CC0.
+Framework, model language and this brief: CC BY 4.0. Code: GPL-3.0. Aquatic Disclosure Schema: CC0.
 
 Screening results from the Aquatic Guardian tool are for scoping and public understanding. They are not legal advice and do not replace a regulatory mixing-zone study, a Clean Water Act §316 demonstration, a Fisheries Act authorisation or species-expert review. Legal status changes: check each instrument's primary source before relying on a date.

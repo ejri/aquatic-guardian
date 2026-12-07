@@ -8,7 +8,7 @@
 |---|---|
 | **Version** | 1.0.0 |
 | **Live site** | [aquaticguardian.netlify.app](https://aquaticguardian.netlify.app/) |
-| **Code** | [Apache-2.0](LICENSE) |
+| **Code** | [GPL-3.0](LICENSE) (third-party RF-DETR weights remain [Apache-2.0](site/models/ATTRIBUTION.md)) |
 | **Docs / text** | [CC BY 4.0](LICENSE-docs.md) (schemas [CC0](LICENSE-docs.md)) |
 | **Repository** | [github.com/ejri/aquatic-guardian](https://github.com/ejri/aquatic-guardian) |
 | **Phase 1 site** | [Governing the Ocean Server Farm](https://oceanic-datacenters-governance.netlify.app) |

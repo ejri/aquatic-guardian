@@ -27,7 +27,7 @@ from build import GROUPS, ROOT, parse_group          # noqa: E402  single source
 OUT = ROOT / "briefs"
 VERSION = "0.1.0"
 LICENCE = ("Framework, model language and this brief: CC BY 4.0. "
-           "Code: Apache-2.0. Aquatic Disclosure Schema: CC0.")
+           "Code: GPL-3.0. Aquatic Disclosure Schema: CC0.")
 DISCLAIMER = (
     "Screening results from the Aquatic Guardian tool are for scoping and public "
     "understanding. They are not legal advice and do not replace a regulatory "

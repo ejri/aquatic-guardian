@@ -8,5 +8,5 @@
     "test:browser": "python3 tests/browser/test_site.py /tmp/shots",
     "serve": "python3 -m http.server 8765 --directory site"
   },
-  "license": "Apache-2.0"
+  "license": "GPL-3.0-only"
 }

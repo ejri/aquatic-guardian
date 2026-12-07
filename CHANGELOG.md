@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Licence**: project code relicensed from Apache-2.0 to **GPL-3.0**. Third-party RF-DETR / Community Fish Detector weights remain Apache-2.0; legacy Ultralytics YOLO stacks remain AGPL-3.0 (`site/models/ATTRIBUTION.md`). Docs/text stay CC BY 4.0; schemas CC0.
 - **Live ocean map contrast**: land fill raised above the ocean mid-tone and coast stroke strengthened so continents read on Netlify; dropped the SVG land drop-shadow filter.
 - **Live ocean map pin alignment**: map box keeps the Equal Earth viewBox aspect (`1000/486.72`); removed `min-height` rules that stretched the container so HTML pins no longer drift off the SVG land.
 - **Conditions DHW chart**: single-day Coral Reef Watch series no longer sets x-span to 0 (NaN/Infinity SVG attributes). `U.chart` pads flat axes; learn browser stubs match the site test’s multi-day CRW series.

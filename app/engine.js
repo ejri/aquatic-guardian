@@ -1,5 +1,5 @@
 /* Aquatic Guardian screening engine (JavaScript mirror of src/aquatic_guardian/screening.py).
- * Apache-2.0. Parity with the Python reference is checked by tests/test_engine_parity.py.
+ * GPL-3.0. Parity with the Python reference is checked by tests/test_engine_parity.py.
  * Screening only: conservative slack-water, stagnant, unstratified near-field assumptions.
  */
 (function (root) {

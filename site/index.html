@@ -1078,7 +1078,7 @@ import aquatic_guardian as ag
 r = ag.screening.screen({"it_load_mw": 24, "delta_t_k": 8, "t_ambient_c": 12})
 fit = ag.occupancy.fit(y, psi_covariates=zone, detection_covariates=turbidity)
 rec = ag.handoff.make("thermal_tidal", "august-p10", assumptions, placeholders, ...)</pre>
-          <p class="small muted" style="margin-top:.8rem">Results on this page: <code>python app/notebook_results.py</code> (fixed seeds). Code Apache-2.0; text CC BY 4.0; schemas CC0.</p>
+          <p class="small muted" style="margin-top:.8rem">Results on this page: <code>python app/notebook_results.py</code> (fixed seeds). Code GPL-3.0; text CC BY 4.0; schemas CC0.</p>
           <p style="margin-top:1.2rem"><b>Printable briefs</b> (one per jurisdiction), generated from the same files as this page:</p>
           <p id="brief-links" class="row" style="margin-top:.6rem;gap:.6rem 1.2rem;flex-wrap:wrap"></p>
         </article>
@@ -1164,7 +1164,7 @@ rec = ag.handoff.make("thermal_tidal", "august-p10", assumptions, placeholders, 
     <div>
       <h2 class="section">Get involved</h2>
       <ul class="serif"><li>Run the PLUMES 2.0 benchmark of the near-field coefficients (Windows 10 or 11; guide in <code>benchmarks/plumes2/</code>).</li><li>Supply species temperature thresholds and welfare parameters.</li><li>Correct the policy tracker with a primary source.</li><li>Test the model language against a real file in your office.</li><li>Translate the framework.</li></ul>
-      <p class="small muted">Code Apache-2.0. Text and data CC BY 4.0. Schemas CC0. Cite with CITATION.cff.</p>
+      <p class="small muted">Code GPL-3.0. Text and data CC BY 4.0. Schemas CC0. Cite with CITATION.cff. Third-party detectors keep their own terms (RF-DETR Apache-2.0).</p>
     </div>
   </div></section>
   <section class="block deep" id="cite" aria-labelledby="cite-h">
@@ -1614,7 +1614,7 @@ rec = ag.handoff.make("thermal_tidal", "august-p10", assumptions, placeholders, 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 /* Aquatic Guardian screening engine (JavaScript mirror of src/aquatic_guardian/screening.py).
- * Apache-2.0. Parity with the Python reference is checked by tests/test_engine_parity.py.
+ * GPL-3.0. Parity with the Python reference is checked by tests/test_engine_parity.py.
  * Screening only: conservative slack-water, stagnant, unstratified near-field assumptions.
  */
 (function (root) {
@@ -1874,7 +1874,7 @@ rec = ag.handoff.make("thermal_tidal", "august-p10", assumptions, placeholders, 
 
 </script>
 <script>
-/* Aquatic Guardian browser simulation kernels. Apache-2.0.
+/* Aquatic Guardian browser simulation kernels. GPL-3.0.
  * Ports of src/aquatic_guardian numerics, imaging, tracking and bioenergetics.
  * tests/test_sims_parity.py checks these against the Python reference.
  */

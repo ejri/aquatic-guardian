@@ -1,4 +1,4 @@
-/* Aquatic Guardian browser simulation kernels. Apache-2.0.
+/* Aquatic Guardian browser simulation kernels. GPL-3.0.
  * Ports of src/aquatic_guardian numerics, imaging, tracking and bioenergetics.
  * tests/test_sims_parity.py checks these against the Python reference.
  */

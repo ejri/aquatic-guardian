@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Python rebuild of EPA PLUMES2.0 (UM3 near field, Brooks far field) with thermal, biological and regulatory screening metrics"
 readme = "README.md"
 requires-python = ">=3.9"
-license = {text = "Apache-2.0"}
+license = {text = "GPL-3.0-only"}
 dependencies = []
 
 [project.optional-dependencies]
